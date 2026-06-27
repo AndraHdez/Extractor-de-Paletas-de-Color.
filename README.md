@@ -1,0 +1,1 @@
+# Extractor-de-Paletas-de-Color.
